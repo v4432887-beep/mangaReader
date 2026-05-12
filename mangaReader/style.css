@@ -1,0 +1,59 @@
+.card-text{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space: nowrap;
+    
+}
+.card{
+    width: 180px;
+    min-width: 180px;
+    max-width: 180px;
+    margin: 6px;
+    text-decoration: none;
+}
+
+
+/* Горизонтальный контейнер */
+/* .cards-scroll {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 16px;
+    padding: 20px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+} */
+
+/* Карточки внутри контейнера */
+/* .cards-scroll .card {
+    flex-shrink: 0;
+    width: 180px;
+    min-width: 180px;
+    max-width: 180px;
+} */
+
+/* Убираем подчеркивание у ссылок */
+/* a {
+    text-decoration: none;
+} */
+
+/* Стилизация скроллбара */
+/* .cards-scroll::-webkit-scrollbar {
+    height: 6px;
+} */
+
+/* .cards-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+} */
+
+/* .cards-scroll::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.cards-scroll::-webkit-scrollbar-thumb:hover {
+    background: #555;
+} */
